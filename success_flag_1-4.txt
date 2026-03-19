@@ -1,0 +1,14 @@
+Flag Testing Started at Wed Dec 17 23:45:57 2025
+=========================================
+[PASS] success_step_1265463_reward_1893.pth | Reward: 2176.00
+[PASS] success_step_1428455_reward_1756.pth | Reward: 2161.00
+[PASS] success_step_1591234_reward_1852.pth | Reward: 2164.00
+[PASS] success_step_1604103_reward_1502.pth | Reward: 2183.00
+[PASS] success_step_1626355_reward_1796.pth | Reward: 2173.00
+[PASS] success_step_1710361_reward_1502.pth | Reward: 2175.00
+[PASS] success_step_1720693_reward_1752.pth | Reward: 2164.00
+[PASS] success_step_1901926_reward_1736.pth | Reward: 2175.00
+[PASS] success_step_2005213_reward_2077.pth | Reward: 2164.00
+[PASS] success_step_2010551_reward_1747.pth | Reward: 2168.00
+=========================================
+Testing Finished. Total Pass: 10/287

@@ -1,0 +1,17 @@
+Flag Testing Started at Tue Dec 16 12:57:09 2025
+=========================================
+[PASS] success_step_5424504_reward_2800.pth | Reward: 2828.00
+[PASS] success_step_5951512_reward_2836.pth | Reward: 2763.00
+[PASS] success_step_5964421_reward_2825.pth | Reward: 2819.00
+[PASS] success_step_6010342_reward_2829.pth | Reward: 2830.00
+[PASS] success_step_6041961_reward_2826.pth | Reward: 2829.00
+[PASS] success_step_6084529_reward_2831.pth | Reward: 2824.00
+[PASS] success_step_6105992_reward_2835.pth | Reward: 2828.00
+[PASS] success_step_6183432_reward_2835.pth | Reward: 2831.00
+[PASS] success_step_6190879_reward_2830.pth | Reward: 2832.00
+[PASS] success_step_6195038_reward_2832.pth | Reward: 2833.00
+[PASS] success_step_6236198_reward_2827.pth | Reward: 2811.00
+[PASS] success_step_6322768_reward_2814.pth | Reward: 2831.00
+[PASS] success_step_6327570_reward_2836.pth | Reward: 2633.00
+=========================================
+Testing Finished. Total Pass: 13/42
